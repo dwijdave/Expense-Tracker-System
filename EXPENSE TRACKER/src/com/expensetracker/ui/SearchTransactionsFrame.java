@@ -1,0 +1,2 @@
+package com.expensetracker.ui;
+public class SearchTransactionsFrame extends javax.swing.JFrame { public SearchTransactionsFrame(){ setTitle("Search Transactions"); setSize(600,400); setVisible(true);} }
